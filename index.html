@@ -36,6 +36,13 @@ dialog{color:var(--ink);background:var(--paper);border:0;padding:0;max-width:min
 @media(max-width:700px){.education-grid,.experience-grid,.skills-grid,.about-grid{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:16.5vw}.display,.experience-intro .display,.skills-content .display,.about-grid .display,.footer-top .display,.education-grid .display{font-size:13.1vw}.project-info{flex-wrap:wrap}.project-info h3{font-size:32px}.job{grid-template-columns:1fr;gap:4px}.job p,.project-info p,.edu-row{font-size:16px}.steps button{padding-block:11px}.step-controls{gap:10px}.hero-overlay p{max-width:48vw}.photo-meta{font-size:11px}.process-label{font-size:10px}.process-label span{padding:4px}.hero-top{flex-wrap:wrap}.hero-aside{flex-wrap:wrap}.hero-aside p{max-width:100%}.footer-details{grid-template-columns:1fr}.process-visual{aspect-ratio:1.43}}
 @media(max-width:370px){.brand-name{font-size:13px}.brand-name>span{font-size:10px}.steps button{font-size:17px}}
 
+
+.wa-contact{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:25;display:grid;place-items:center;width:56px;height:56px;background:#12864a;color:white;border:2px solid #fff;border-radius:50%;box-shadow:0 4px 16px #13281b38;transition:transform .2s,background .2s}
+.wa-contact svg{width:68%;height:68%}
+.wa-contact:hover,.wa-contact:focus-visible{background:#096639;transform:translateY(-3px)}
+.wa-contact:focus-visible{outline:3px solid #86eab4;outline-offset:3px}
+.footer-base{padding-right:70px}
+@media(max-width:700px){.wa-contact{width:49px;height:49px;right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom,0px))}.footer-base{padding-right:0;padding-bottom:58px}.site-header:has(nav.open)~.wa-contact{visibility:hidden}}
 </style>
 
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -169,10 +176,15 @@ dialog{color:var(--ink);background:var(--paper);border:0;padding:0;max-width:min
 <div class="shell footer-inner">
 <div class="section-kicker light reveal"><span class="tiny-line"></span> Let's create something meaningful</div>
 <div class="footer-top"><h2 class="display reveal">Have a space<br> <em>in mind?</em></h2><div class="footer-cta reveal"><p>Let’s talk about your ideas and how we can bring them to life.</p><a class="solid-button" href="mailto:ybahani99@gmail.com">Start a conversation <span>+</span></a></div></div>
-<div class="footer-details"><div><span class="mono">EMAIL</span><a href="mailto:ybahani99@gmail.com">ybahani99@gmail.com</a></div><div><span class="mono">PHONE</span><a href="tel:+96181781121">+961 81 781 121</a><a href="tel:+96181565198">+961 81 565 198</a></div><div><span class="mono">LOCATION</span><p>Borj Al-Chemali, Tyre, Lebanon</p></div></div>
+<div class="footer-details"><div><span class="mono">EMAIL</span><a href="mailto:ybahani99@gmail.com">ybahani99@gmail.com</a></div><div><span class="mono">WHATSAPP</span><a href="https://wa.me/96181781121" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yara on WhatsApp at +961 81 781 121">+961 81 781 121</a></div><div><span class="mono">LOCATION</span><p>Borj Al-Chemali, Tyre, Lebanon</p></div></div>
 <div class="footer-base"><a href="#top" class="footer-logo"><img src="assets/YB-white.png" width="48" height="48" alt=""><span>Yara Bahani<span>Architectural Engineer</span></span></a><span>© <span id="year">2026</span> Yara Bahani</span><a href="#top" class="text-link">Back to top <span class="link-mark">+</span></a></div>
 </div>
 </footer>
+<a class="wa-contact" href="https://wa.me/96181781121" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yara on WhatsApp at +961 81 781 121" title="Chat on WhatsApp">
+<svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
+<path d="M5.2 22.3A12.4 12.4 0 1 1 10 27L3.4 28.7Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+<path fill="currentColor" d="M11.4 8.8c.5 0 .8.2 1 .7l1.5 3.5c.2.5.1.8-.2 1.2l-1.1 1.3c-.2.2-.2.5 0 .8 1.2 2 2.8 3.3 4.9 4.2.4.2.7.1.9-.2l1.6-1.9c.3-.4.6-.4 1.1-.2l3.2 1.6c.4.2.5.4.4.9-.1 1.9-1.6 3.2-3.8 3.3-2.2.1-5.8-1.5-8.5-4-2.6-2.5-4.2-5.2-4.2-7.4 0-1.4.6-2.6 1.6-3.5.4-.3 1-.3 1.6-.3Z"/>
+</svg></a>
 <dialog id="project-modal" aria-labelledby="modal-title"><div class="modal-inner"><button class="modal-close" aria-label="Close design study">×</button><img id="modal-image" alt=""><div class="modal-content"><div><p class="mono" id="modal-category"></p><h2 id="modal-title"></h2></div><p id="modal-description"></p><p class="modal-note">Illustrative concept imagery — not a completed project.</p></div><div class="modal-controls"><button id="prev-project">Previous study</button><span class="mono" id="modal-count"></span><button id="next-project">Next study</button></div></div></dialog>
 <script>
 (() => {
